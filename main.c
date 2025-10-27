@@ -89,7 +89,7 @@ int getDirection(int* coordY, int* coordX) {
                 break;
             }
             break;
-        case 'L':
+        case 'L': //
             if (*coordX > 0) {
                 *coordX = *coordX - 1;
             } else {
